@@ -53,6 +53,12 @@ Lumno Ultra ships with **no hardcoded Supabase credentials**. To enable cross-de
 
 ---
 
+## Ecosystem & Links
+
+- **Hesperos Independent Software Matrix**: [hesperosai.com](https://hesperosai.com/)
+- **Docs & Guides**: [hesperosai.com/docs](https://hesperosai.com/docs)
+- **Related Obsidian & Research Tools**: [WikiLoom](https://github.com/hesperos-lab/wikiloom) · [MindLoom](https://mindloom.hesperosai.com/) · [Zotero Assistant](https://za.hesperosai.com/)
+
 ## License & Upstream Attribution
 
 Lumno Ultra is released under the **GNU General Public License v3.0** ([`LICENSE`](./LICENSE)), inheriting and respecting the GPL-3.0 license of the upstream project:
