@@ -56,6 +56,13 @@ npm run package:store
 
 ---
 
+## 生态与延伸阅读
+
+- **Hesperos 独立软件工具矩阵**：[hesperosai.com](https://hesperosai.com/)
+- **Hesperos 实战文档中心**：[hesperosai.com/docs](https://hesperosai.com/docs)
+- **关联科研与知识管理工具**：[WikiLoom (MIT)](https://github.com/hesperos-lab/wikiloom) · [MindLoom](https://mindloom.hesperosai.com/zh/)（[国内站](https://mindloom.sukli.top/) / [GitHub](https://github.com/hesperos-lab/mindloom)）· [Zotero Assistant](https://za.hesperosai.com/)（[GitHub](https://github.com/hesperos-lab/zotero-assistant)）· [WePress](https://wepress.sukli.top/)（[GitHub](https://github.com/hesperos-lab/wepress)）
+- **Hesperos 远程 MCP 套件**：`https://mcp.sukli.top/mcp`（国内直连）· `https://mcp.hesperosai.com/mcp`（全球端点）
+
 ## 开源协议与致谢
 
 本项目严格遵循上游项目的 **GNU General Public License v3.0 (GPL-3.0)** 协议开源（详见 [`LICENSE`](./LICENSE)）：
