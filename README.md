@@ -57,7 +57,8 @@ Lumno Ultra ships with **no hardcoded Supabase credentials**. To enable cross-de
 
 - **Hesperos Independent Software Matrix**: [hesperosai.com](https://hesperosai.com/)
 - **Docs & Guides**: [hesperosai.com/docs](https://hesperosai.com/docs)
-- **Related Obsidian & Research Tools**: [WikiLoom](https://github.com/hesperos-lab/wikiloom) · [MindLoom](https://mindloom.hesperosai.com/) · [Zotero Assistant](https://za.hesperosai.com/)
+- **Related Obsidian & Research Tools**: [WikiLoom (MIT)](https://github.com/hesperos-lab/wikiloom) · [MindLoom](https://mindloom.hesperosai.com/) ([GitHub](https://github.com/hesperos-lab/mindloom)) · [Zotero Assistant](https://za.hesperosai.com/) ([GitHub](https://github.com/hesperos-lab/zotero-assistant)) · [WePress](https://wepress.sukli.top/) ([GitHub](https://github.com/hesperos-lab/wepress))
+- **Hesperos Remote MCP Suite**: `https://mcp.hesperosai.com/mcp` (Global) · `https://mcp.sukli.top/mcp` (Mainland China)
 
 ## License & Upstream Attribution
 
